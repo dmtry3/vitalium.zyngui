@@ -1,0 +1,10 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<urn:distrho:vitalium> ui:ui <http://zynthian.org/plugins/zyngui/user/vitalium#vitalium> .
+
+<http://zynthian.org/plugins/zyngui/user/vitalium#vitalium>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_vitalium.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_vitalium.html> .
